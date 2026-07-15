@@ -1,0 +1,7 @@
+autogen-agentchat
+autogen-ext[openai]
+streamlit
+duckduckgo-search
+deepeval
+python-dotenv
+requests
